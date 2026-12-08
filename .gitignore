@@ -1,0 +1,50 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Datasets - never upload
+data/*
+!data/.gitkeep
+
+# Model weights and generated models
+models/*
+!models/.gitkeep
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.safetensors
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+build/
+coverage/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
