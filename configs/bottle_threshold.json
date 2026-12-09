@@ -1,0 +1,11 @@
+{
+    "dataset": "MVTec AD Bottle",
+    "method": "95th percentile of normal calibration image scores",
+    "percentile": 95,
+    "threshold": 0.11359445750713348,
+    "calibration_image_count": 42,
+    "memory_bank_image_count": 167,
+    "memory_bank_path": "models/bottle_memory_bank_calibrated.pt",
+    "score_type": "maximum patch cosine distance",
+    "random_seed": 42
+}

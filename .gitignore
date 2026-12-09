@@ -47,4 +47,6 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
-
+# Generated outputs
+outputs/*
+!outputs/*.csv

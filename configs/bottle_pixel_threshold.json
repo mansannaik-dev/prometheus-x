@@ -1,0 +1,13 @@
+{
+    "dataset": "MVTec AD Bottle",
+    "method": "Percentile of pixel anomaly scores from normal calibration images",
+    "percentile": 99.99,
+    "pixel_threshold": 0.09192617982625961,
+    "calibration_image_count": 42,
+    "calibration_pixel_count": 2107392,
+    "memory_bank_path": "models/bottle_memory_bank_calibrated.pt",
+    "feature_dimension": 256,
+    "output_image_size": 224,
+    "random_seed": 42,
+    "note": "Exploratory pixel threshold. Requires independent defect localization evaluation."
+}

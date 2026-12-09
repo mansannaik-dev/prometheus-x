@@ -1,0 +1,21 @@
+{
+    "dataset": "MVTec AD Bottle",
+    "method": "Percentile of Gaussian-smoothed pixel anomaly scores from normal calibration images",
+    "percentile": 99.99,
+    "pixel_threshold": 0.08897348493337631,
+    "calibration_image_count": 42,
+    "calibration_pixel_count": 2107392,
+    "memory_bank_path": "models/bottle_memory_bank_calibrated.pt",
+    "feature_dimension": 256,
+    "output_image_size": 224,
+    "smoothing": {
+        "method": "GaussianBlur",
+        "kernel": [
+            5,
+            5
+        ],
+        "sigma": 1.0
+    },
+    "random_seed": 42,
+    "note": "Exploratory smoothed pixel threshold. The same smoothing parameters must be used during defect localization evaluation."
+}

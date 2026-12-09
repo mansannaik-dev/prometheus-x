@@ -1,0 +1,18 @@
+{
+    "dataset": "MVTec AD Bottle",
+    "method": "Normal-only smoothed pixel threshold calibration",
+    "pixel_threshold": 0.09044603258371353,
+    "percentile": 99.99,
+    "calibration_images": 42,
+    "total_normal_pixels": 2107392,
+    "smoothing": {
+        "method": "GaussianBlur",
+        "kernel": [
+            3,
+            3
+        ],
+        "sigma": 0.8
+    },
+    "memory_bank": "C:\\Users\\HP\\PROMETHEUS-X\\models\\bottle_memory_bank_calibrated.pt",
+    "image_size": 224
+}
