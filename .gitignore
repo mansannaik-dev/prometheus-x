@@ -50,3 +50,7 @@ Thumbs.db
 # Generated outputs
 outputs/*
 !outputs/*.csv
+
+# Stage 6 research figures
+!outputs/spatial_distribution_comparison.png
+!outputs/spatial_distribution_comparison.pdf

@@ -1,0 +1,29 @@
+{
+    "dataset": "MVTec AD Bottle",
+    "method": "90th percentile of per-patch nearest-neighbour cosine distances",
+    "shift_score_type": "Image-level 90th percentile of patch cosine distances",
+    "shift_percentile": 90.0,
+    "calibration_image_count": 42,
+    "memory_bank_image_count": 167,
+    "memory_bank_path": "models/bottle_memory_bank_calibrated.pt",
+    "feature_dimension": 256,
+    "feature_map_resolution": [
+        112,
+        112
+    ],
+    "input_image_size": 224,
+    "random_seed": 42,
+    "calibration_images_excluded_from_memory_bank": true,
+    "reference_statistics": {
+        "minimum": 0.01850603818893433,
+        "maximum": 0.027612185478210455,
+        "mean": 0.021945087256885713,
+        "standard_deviation": 0.0020719439218389946,
+        "median": 0.021770361065864566,
+        "p90": 0.024837036132812504,
+        "p95": 0.025492303371429447,
+        "p99": 0.027494231045246134
+    },
+    "reference_csv": "outputs/distribution_shift_calibration.csv",
+    "decision_thresholds": null
+}
